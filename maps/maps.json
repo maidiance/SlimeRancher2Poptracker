@@ -1,0 +1,56 @@
+[
+    {
+        "name": "Fabricator",
+        "location_size": 30,
+        "location_border_thickness": 1,
+        "img": "images/maps/fabricator.png"
+    },
+    {
+        "name": "EmberValley",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/ember_valley.png"
+    },
+    {
+        "name": "GreyLabyrinth",
+        "location_size": 55,
+        "location_border_thickness": 1,
+        "img": "images/maps/grey_labyrinth.png"
+    },
+    {
+        "name": "PowderfallBluffs",
+        "location_size": 12,
+        "location_border_thickness": 1,
+        "img": "images/maps/powderfall_bluffs.png"
+    },
+    {
+        "name": "RainbowFields",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/rainbow_fields.png"
+    },
+    {
+        "name": "StarlightStrand",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/starlight_strand.png"
+    },
+    {
+        "name": "PlortMarket",
+        "location_size": 15,
+        "location_border_thickness": 1,
+        "img": "images/maps/plort_market.png"
+    },
+    {
+        "name": "Slimepedia",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/slimepedia.png"
+    },
+    {
+        "name": "PolestarProvisions",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/polestar_provisions.png"
+    }
+]
