@@ -1,0 +1,1429 @@
+[
+    {
+        "name": "EmberValley",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            "ember_valley_access"
+        ],
+        "children": [
+            {
+                "name": "Treasure Pod Ember Valley - Broken pillar alcove above first grassy geyser",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 854,
+                        "y": 529
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Broken pillar alcove with Cuberry Tree",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 1062,
+                        "y": 501
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - By basalt shore entrance",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 758,
+                        "y": 422
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Behind the highest pillar",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 752,
+                        "y": 480
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - In Batty Plort door behind spawn",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 1141,
+                        "y": 555
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Broken pillar above beach entrance",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 957,
+                        "y": 557
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - In Angler Plort door behind ancient stone building",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 999,
+                        "y": 747
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Right geyser in Feral Slime beach area",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 842,
+                        "y": 626
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Waterfall high above Pink Angler pool",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 751,
+                        "y": 608
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Hidden beach alcove by Pink Angler pool",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 777,
+                        "y": 680
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Secret alcove below South teleporter",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 620,
+                        "y": 857
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Stone arch overlooking South teleporter",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 673,
+                        "y": 780
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Path above outdoor Rock Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 783,
+                        "y": 182
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Ledge below Tabby Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 684,
+                        "y": 64
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Hidden path by Basalt beach entrance",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 745,
+                        "y": 331
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Geyser jump in Boom Plort cave door ",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 950,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Northeast Cliff Edge",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 944,
+                        "y": 162
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Above Crystal Gordo Geyser",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 766,
+                        "y": 288
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Oasis waterfall above Crystal Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 648,
+                        "y": 267
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Above Rock Gordo geyser",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 1033,
+                        "y": 424
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - By Powderfall Bluffs entrance",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 623,
+                        "y": 273
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Jetpack shortcut to Crystal Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 732,
+                        "y": 332
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Highest lava pool on feral path",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 618,
+                        "y": 487
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Leaf-covered hidden cave before Boom Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 535,
+                        "y": 453
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - First pod behind Boom Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 283,
+                        "y": 503
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Second pod behind Boom Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 273,
+                        "y": 497
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Top of Lava Cave",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 642,
+                        "y": 664
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Below southernmost lava waterfall",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 527,
+                        "y": 696
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Behind Batty Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 552,
+                        "y": 609
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Past lava pools by southernmost lava waterfall",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 562,
+                        "y": 748
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Below research drone SE of Boom Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 464,
+                        "y": 621
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Pillar in front of Boom Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 465,
+                        "y": 523
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Southmost cliff face by Angler Slimes",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 759,
+                        "y": 757
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Low lava alcove by Amphitheatre",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 399,
+                        "y": 655
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Ember Valley - Behind Amphitheatre",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 411,
+                        "y": 881
+                    }
+                ]
+            },
+            {
+                "name": "Gordo - Rock",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["gordos"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 999,
+                        "y": 418
+                    }
+                ]
+            },
+            {
+                "name": "Gordo - Tabby",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["gordos"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 683,
+                        "y": 38
+                    }
+                ]
+            },
+            {
+                "name": "Gordo - Crystal",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["gordos"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 742,
+                        "y": 279
+                    }
+                ]
+            },
+            {
+                "name": "Gordo - Batty",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["gordos"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 564,
+                        "y": 619
+                    }
+                ]
+            },
+            {
+                "name": "Gordo - Boom",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["gordos"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 303,
+                        "y": 490
+                    }
+                ]
+            },
+            {
+                "name": "Map Node - Ember Valley 1",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["map_nodes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 853,
+                        "y": 435
+                    }
+                ]
+            },
+            {
+                "name": "Map Node - Ember Valley 2",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["map_nodes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 707,
+                        "y": 206
+                    }
+                ]
+            },
+            {
+                "name": "Map Node - Ember Valley 3",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["map_nodes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 465,
+                        "y": 558
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Ember Valley - Before 3-geyser main area",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone_archive_key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 852,
+                        "y": 495
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Ember Valley - Below Angler ruins",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone_archive_key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 1019,
+                        "y": 741
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Ember Valley - Next to Tabby Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone_archive_key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 708,
+                        "y": 28
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Ember Valley - In main lava cave",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone_archive_key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 655,
+                        "y": 663
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Ember Valley - Grey Labyrinth Gate",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone_archive_key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 266,
+                        "y": 512
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Ember Valley - Magma Fields Perch",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone_archive_key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 464,
+                        "y": 604
+                    }
+                ]
+            },
+            {
+                "name": "Ghostly Drone Ember Valley - Hot Spring above Powderfall Bluffs Entrance",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["ghostly_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 648,
+                        "y": 300,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "Region Gate - Powderfall Bluffs",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["^$CheckVisibility|BundledRegions"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 539,
+                        "y": 179
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Ember Valley - Batty (Below Spawn)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 1162,
+                        "y": 540,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Ember Valley - Angler (Ruins)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 985,
+                        "y": 772,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Ember Valley - 3x Boom (Cave)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 962,
+                        "y": 357,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Ember Valley - Batty-Boom-Tabby (Powderfall Bluffs)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "EmberValley",
+                        "x": 614,
+                        "y": 293,
+                        "shape": "diamond"
+                    }
+                ]
+            }
+        ]
+    }
+]

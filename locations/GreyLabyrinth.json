@@ -1,0 +1,1419 @@
+[
+    {
+        "name": "GreyLabyrinth",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            "radiant_projector_blueprint, starlight_strand_access",
+            "radiant_projector_blueprint, ember_valley_access"
+        ],
+        "children": [
+            {
+                "name": "Shadow Plort Door Waterworks - Across from Starlight Strand entrance",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 819,
+                        "y": 3157,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Waterworks - Inside glass button puzzle in front of giant coral",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 1396,
+                        "y": 3472,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Waterworks - Hidden on long plantlife wall",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 1489,
+                        "y": 3587,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Waterworks - Next to button to the Impossible Sky",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 1771,
+                        "y": 3691,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Lava Depths - Above Rock Plort Door by the Impossible Sky entrance",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 2876,
+                        "y": 2968,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Lava Depths - Through Boom Plort door right of Ember Valley entrance",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 3400,
+                        "y": 2799,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Lava Depths - In underground lava tunnel with Rock Plort statue",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 3008,
+                        "y": 2998,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Lava Depths - Behind massive Slime Statue with lava waterfall in the northeast",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 2742,
+                        "y": 2491,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Lava Depths - Above lava waterfall before Feral Slime hallway",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 3083,
+                        "y": 2586,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Impossible Sky - Door near Gigi projector leading to Stabilizing Gate",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 1959,
+                        "y": 2880
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Impossible Sky - Overlook pointed towards Dream Land",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 1242,
+                        "y": 2555,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Impossible Sky - Far east island",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 2428,
+                        "y": 2820,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Impossible Sky - Hidden right area before Prismacore door",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 2241,
+                        "y": 2397,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Impossible Sky - Top of northwest spiral tower",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 1917,
+                        "y": 2727,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Dream Land - Cave underneath southeast Stabilizing Gate",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 1364,
+                        "y": 2263,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Dream Land - Door to Waterworks",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 585,
+                        "y": 2735
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Dream Land - Glass room looking across to the east from the west",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 855,
+                        "y": 2471,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Dream Land - Top of pillar before central Stabilizing Gate",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 406,
+                        "y": 2061,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Dream Land - Next to southern map node",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 444,
+                        "y": 2545,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Dream Land - Furthest northwest building before Nullifier Door",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 290,
+                        "y": 1123,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Terrarium - Lily pad in front of Hyper Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 3784,
+                        "y": 2062,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Terrarium - Behind Terrarium Bell",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 3822,
+                        "y": 1909,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Terrarium - Door to Lava Depths",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 3317,
+                        "y": 2566
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Terrarium - High hidden alcove in main room",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 3411,
+                        "y": 2531,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Plort Door Terrarium - High above snow room",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["shadow_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 3724,
+                        "y": 2524,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Gordo - Sloomber",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["gordos"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 788,
+                        "y": 1031
+                    }
+                ]
+            },
+            {
+                "name": "Gordo - Twin",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["gordos"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 2122,
+                        "y": 2452
+                    }
+                ]
+            },
+            {
+                "name": "Gordo - Kinetic",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["gordos"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 3933,
+                        "y": 2067
+                    }
+                ]
+            },
+            {
+                "name": "Map Node - Grey Labyrinth 1",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access"
+                ],
+                "visibility_rules":["map_nodes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 20,
+                        "y": 20
+                    }
+                ]
+            },
+            {
+                "name": "Map Node - Grey Labyrinth 2",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access"
+                ],
+                "visibility_rules":["map_nodes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 20,
+                        "y": 20
+                    }
+                ]
+            },
+            {
+                "name": "Map Node - Grey Labyrinth 3",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["map_nodes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 20,
+                        "y": 20
+                    }
+                ]
+            },
+            {
+                "name": "Map Node - Grey Labyrinth 4",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["map_nodes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 20,
+                        "y": 20
+                    }
+                ]
+            },
+            {
+                "name": "Map Node - Grey Labyrinth 5",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["map_nodes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 20,
+                        "y": 20
+                    }
+                ]
+            },
+            {
+                "name": "Map Node - Grey Labyrinth 6",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["map_nodes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 20,
+                        "y": 20
+                    }
+                ]
+            },
+            {
+                "name": "Map Node - Grey Labyrinth 7",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["map_nodes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 20,
+                        "y": 20
+                    }
+                ]
+            },
+            {
+                "name": "Ghostly Drone Grey Labyrinth - Dream Land Entrance",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules":["ghostly_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 1450,
+                        "y": 2145,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "Ghostly Drone Grey Labyrinth - Terrarium",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules":["ghostly_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 3584,
+                        "y": 2050,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "Ghostly Drone Grey Labyrinth - Prismacore Bridge",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules":["ghostly_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 2168,
+                        "y": 1420,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Grey Labyrinth - Rock (Waterworks)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 1397,
+                        "y": 3582,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Grey Labyrinth - Angler-Boom (Waterworks)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 1556,
+                        "y": 3349,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Grey Labyrinth - Batty (Waterworks)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 1674,
+                        "y": 3666,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Grey Labyrinth - Rock 2 (Lava Depths)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 3030,
+                        "y": 2972,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Grey Labyrinth - Rock (Lava Depths entrance)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 2964,
+                        "y": 2966,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Grey Labyrinth - Rock (Lava Depths main room)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 2919,
+                        "y": 2966,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Grey Labyrinth - Boom (Terrarium > Lava Depths)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 20,
+                        "y": 20,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Grey Labyrinth - Boom (Lava Depths Feral Area)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 20,
+                        "y": 20,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Grey Labyrinth - Shadow-Sloomber-Twin (The Impossible Sky)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 20,
+                        "y": 20,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Grey Labyrinth - Hunter (Terrarium)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 3384,
+                        "y": 2195,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Grey Labyrinth - Angler (Terrarium)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules":["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 3861,
+                        "y": 2172,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Ring Harmonizer - Waterworks",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 20,
+                        "y": 20
+                    }
+                ]
+            },
+            {
+                "name": "Ring Harmonizer - Lava Depths",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 3135,
+                        "y": 2531
+                    }
+                ]
+            },
+            {
+                "name": "Ring Harmonizer - Dreamland",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 894,
+                        "y": 1555
+                    }
+                ]
+            },
+            {
+                "name": "Ring Harmonizer - Terrarium",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 20,
+                        "y": 20
+                    }
+                ]
+            },
+            {
+                "name": "Ring Harmonizer - Core Path",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 2168,
+                        "y": 2265
+                    }
+                ]
+            },
+            {
+                "name": "Gigi's Kiosk Nullifier",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "GreyLabyrinth",
+                        "x": 20,
+                        "y": 20
+                    }
+                ]
+            }
+        ]
+    }
+]

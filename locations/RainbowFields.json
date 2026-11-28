@@ -1,0 +1,1060 @@
+[
+    {
+        "name": "RainbowFields",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            " "
+        ],
+        "children": [
+            {
+                "name": "Treasure Pod Conservatory - West above The Gully area",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": ["progressive_jetpack"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 558,
+                        "y": 301
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Conservatory - Behind The Den",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "the_den_access"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 733,
+                        "y": 753
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Conservatory - Behind The Archway",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "the_archway_access"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 885,
+                        "y": 515
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Conservatory - Gully",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "the_gully_access"
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone_archive_key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 596,
+                        "y": 323
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Conservatory - Above Gully entrance",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone_archive_key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 581,
+                        "y": 379
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Conservatory - The Den",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "the_den_access, progressive_jetpack"
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone_archive_key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 665,
+                        "y": 662
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Conservatory - Archway",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "the_archway_access, progressive_jetpack"
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone_archive_key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 931,
+                        "y": 537
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Conservatory - Tidepools",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "the_tidepools_access"
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone_archive_key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 797,
+                        "y": 234
+                    }
+                ]
+            },
+            {
+                "name": "Ghostly Drone Conservatory - Archway-Den-Gully",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "the_archway_access", "the_den_access", "the_gully_access"
+                ],
+                "visibility_rules": ["ghostly_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 610,
+                        "y": 274,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "Ghostly Drone Conservatory - Digsite",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "the_digsite_access"
+                ],
+                "visibility_rules": ["ghostly_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": ["the_digsite_access"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 639,
+                        "y": 775,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "Ghostly Drone Conservatory - Tidepools",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "the_tidepools_access"
+                ],
+                "visibility_rules": ["ghostly_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": ["the_tidepools_access"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 788,
+                        "y": 299,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - Behind Tabby Puzzle Door",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "@RainbowFields/Plort Door Rainbow Fields - Tabby/Location"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 371,
+                        "y": 458
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - Behind Phosphor Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 391,
+                        "y": 482
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - Top of Central Mountain",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": ["progressive_jetpack"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 259,
+                        "y": 525
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - Behind Central Mountain",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 255,
+                        "y": 515
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - Before North Sand Area",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 314,
+                        "y": 403
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - After 2nd Ember Valley Teleporter Chamber",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": ["progressive_jetpack"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 297,
+                        "y": 261
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - Southeast Sandy Area",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": ["progressive_jetpack"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 399,
+                        "y": 654
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - Behind Southeast Rock Pillar",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": ["progressive_jetpack"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 396,
+                        "y": 699
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - After 2nd Starlight Strand Teleporter Activated",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "@StarlightStrand/Gordo - Ringtail/Location, progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 382,
+                        "y": 641
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - After 2nd Ember Valley Teleporter Activated",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "@EmberValley/Gordo - Tabby/Location, progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 328,
+                        "y": 293
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - Feral Pathway behind Pink Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "@RainbowFields/Gordo - Pink/Location"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 270,
+                        "y": 389
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - Below 2nd Ember Valley Teleporter Chamber Entrance",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 321,
+                        "y": 325
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - Top of hill in front of Pink Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 189,
+                        "y": 468
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - Small cave by 2nd Grey Labyrinth Teleporter",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 127,
+                        "y": 510
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - Southwest Sandy Area",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 87,
+                        "y": 650
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - Cave under Refinery Link",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 189,
+                        "y": 588
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - Behind Ember Valley Teleporter",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 38,
+                        "y": 395
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Rainbow Fields - Top of the North Spire",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 326,
+                        "y": 174
+                    }
+                ]
+            },
+            {
+                "name": "Gordo - Pink",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["gordos"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 209,
+                        "y": 408
+                    }
+                ]
+            },
+            {
+                "name": "Gordo - Cotton",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["gordos"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 264,
+                        "y": 619
+                    }
+                ]
+            },
+            {
+                "name": "Gordo - Phosphor",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["gordos"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 400,
+                        "y": 508
+                    }
+                ]
+            },
+            {
+                "name": "Map Node - Rainbow Fields 1",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["map_nodes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 233,
+                        "y": 589
+                    }
+                ]
+            },
+            {
+                "name": "Map Node - Rainbow Fields 2",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["map_nodes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 147,
+                        "y": 513
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Rainbow Fields - First big area",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone_archive_key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 276,
+                        "y": 470
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Rainbow Fields - By path to Starlight Strand",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone_archive_key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 186,
+                        "y": 563
+                    }
+                ]
+            },
+            {
+                "name": "Ghostly Drone Rainbow Fields - Central Spire",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["ghostly_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 269,
+                        "y": 527,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "Region Gate - Ember Valley",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack", "@RainbowFields/Gordo - Pink/Location"
+                ],
+                "visibility_rules": ["bundled_regions"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 157,
+                        "y": 401
+                    }
+                ]
+            },
+            {
+                "name": "Region Gate - Starlight Strand",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "@RainbowFields/Gordo - Cotton/Location"
+                ],
+                "visibility_rules": ["bundled_regions"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 180,
+                        "y": 645
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Rainbow Fields - Tabby",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "RainbowFields",
+                        "x": 391,
+                        "y": 459,
+                        "shape": "diamond"
+                    }
+                ]
+            }
+        ]
+    }
+]

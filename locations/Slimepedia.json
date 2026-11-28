@@ -1,0 +1,2658 @@
+[
+    {
+        "name": "Slimepedia",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            " "
+        ],
+        "children": [
+            {
+                "name": "Pink Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 60,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Cotton Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 156,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Tabby Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 257,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Phosphor Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 354,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Lucky Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["rng_slimes, slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 156,
+                        "y": 750
+                    }
+                ]
+            },
+            {
+                "name": "Gold Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["rng_slimes, slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 60,
+                        "y": 750
+                    }
+                ]
+            },
+            {
+                "name": "Dervish Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["weather, slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 354,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Tangle Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["weather, slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 257,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Largo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 550,
+                        "y": 750
+                    }
+                ]
+            },
+            {
+                "name": "Tarr",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_slimes, tarr"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 454,
+                        "y": 750
+                    }
+                ]
+            },
+            {
+                "name": "Feral Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 354,
+                        "y": 750
+                    }
+                ]
+            },
+            {
+                "name": "Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 650,
+                        "y": 750
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Slimes",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 597,
+                        "y": 80
+                    }
+                ]
+            },
+            {
+                "name": "Yolky Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["rng_slimes, slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 60,
+                        "y": 655
+                    }
+                ]
+            },
+            {
+                "name": "Crystal Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access", "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 60,
+                        "y": 460
+                    }
+                ]
+            },
+            {
+                "name": "Fire Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access"
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 257,
+                        "y": 460
+                    }
+                ]
+            },
+            {
+                "name": "Batty Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access"
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 257,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Boom Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access", "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 156,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Angler Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access", "starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 60,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Ringtail Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access", "starlight_strand_access", "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 60,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Rock Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access", "starlight_strand_access", "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 156,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Flutter Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 354,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Hunter Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access", "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 156,
+                        "y": 460
+                    }
+                ]
+            },
+            {
+                "name": "Honey Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 257,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Puddle Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access", "ember_valley_access", "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 354,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Saber Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 156,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Shadow Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access, starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 257,
+                        "y": 750
+                    }
+                ]
+            },
+            {
+                "name": "Sloomber Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access, starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 354,
+                        "y": 460
+                    }
+                ]
+            },
+            {
+                "name": "Twin Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access, starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 156,
+                        "y": 655
+                    }
+                ]
+            },
+            {
+                "name": "Hyper Slime",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_slimes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 60,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Carrot",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1044,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Water Lettuce",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1044,
+                        "y": 750
+                    }
+                ]
+            },
+            {
+                "name": "Pogofruit",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 845,
+                        "y": 655
+                    }
+                ]
+            },
+            {
+                "name": "Hen Hen",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1341,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Chickadoo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1241,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Roostro",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1241,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Elder Hen",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 845,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Elder Roostro",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 947,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Jellystone",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1441,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Water",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "water_tank"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1241,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Stony Hen",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1341,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Stony Chick",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1241,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Deep Brine",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1441,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Strange Diamond",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1645,
+                        "y": 655
+                    }
+                ]
+            },
+            {
+                "name": "Storm Glass",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources, weather"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1545,
+                        "y": 655
+                    }
+                ]
+            },
+            {
+                "name": "Lightning Mote",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources, weather"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1645,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Drift Crystal",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources, weather"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1645,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Cuberry",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 845,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Odd Onion",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access", "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1044,
+                        "y": 655
+                    }
+                ]
+            },
+            {
+                "name": "Pomegranite",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access", "ember_valley_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 845,
+                        "y": 750
+                    }
+                ]
+            },
+            {
+                "name": "Prickle Pear",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 947,
+                        "y": 750
+                    }
+                ]
+            },
+            {
+                "name": "Primordy Oil",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1645,
+                        "y": 460
+                    }
+                ]
+            },
+            {
+                "name": "Lava Dust",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1545,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Briar Hen",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 947,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Briar Chick",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 845,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Ore",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access", "starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1441,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Silky Sand",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access", "starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1645,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Sea Hen",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access", "ember_valley_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 947,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Sea Chick",
+                "access_rules": [
+                    "starlight_strand_access", "ember_valley_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 845,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Heart Beet",
+                "access_rules": [
+                    "starlight_strand_access", "ember_valley_access", "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1144,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Mint Mango",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 947,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Painted Hen",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1144,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Painted Chick",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1044,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Wild Honey",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1645,
+                        "y": 750
+                    }
+                ]
+            },
+            {
+                "name": "Buzz Wax",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access", "ember_valley_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1645,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Moondew Nectar",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1241,
+                        "y": 655
+                    }
+                ]
+            },
+            {
+                "name": "Slime Fossil",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1441,
+                        "y": 655
+                    }
+                ]
+            },
+            {
+                "name": "Sun Sap",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1441,
+                        "y": 750
+                    }
+                ]
+            },
+            {
+                "name": "Thundercluck",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1144,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Thunder Chick",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1044,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Perfect Snowflake",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1545,
+                        "y": 460
+                    }
+                ]
+            },
+            {
+                "name": "Snowball",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1341,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Candied Hen",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access, starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1144,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Candied Chick",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access, starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1044,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Royal Jelly",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access, starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1545,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Magma Comb",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access, starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1441,
+                        "y": 460
+                    }
+                ]
+            },
+            {
+                "name": "Polaricherry",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access, starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 947,
+                        "y": 655
+                    }
+                ]
+            },
+            {
+                "name": "Aqua Glass",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access, starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1441,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Dream Bubble",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access, starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1545,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Tin Petal",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access, starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1545,
+                        "y": 750
+                    }
+                ]
+            },
+            {
+                "name": "Black Indigonium",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access, starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1545,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Unstable Resources",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access, starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1341,
+                        "y": 655
+                    }
+                ]
+            },
+            {
+                "name": "Sprinkles",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access, starlight_strand_access"
+                ],
+                "visibility_rules": ["sanctuary"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1241,
+                        "y": 750
+                    }
+                ]
+            },
+            {
+                "name": "Turbo Tater",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "radiant_projector_blueprint, ember_valley_access",
+                    "radiant_projector_blueprint, starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_resources"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 1144,
+                        "y": 655
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Cotton",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 550,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Dervish",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["weather, slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 750,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Phosphor",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 750,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Pink",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 454,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Tangle",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["weather, slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 650,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Tabby",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 650,
+                        "y": 163
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Boom",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access", "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 550,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Batty",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access"
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 650,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Crystal",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access", "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 454,
+                        "y": 460
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Fire",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access"
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 650,
+                        "y": 460
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Angler",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access", "starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 454,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Rock",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access", "starlight_strand_access", "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 550,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Ringtail",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access", "starlight_strand_access", "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 454,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Flutter",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 750,
+                        "y": 262
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Honey",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 650,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Hunter",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access", "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 550,
+                        "y": 460
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Puddle",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "starlight_strand_access", "ember_valley_access", "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 750,
+                        "y": 362
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Saber",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "powderfall_bluffs_access"
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 550,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Hyper",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 454,
+                        "y": 556
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Sloomber",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access, starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 750,
+                        "y": 460
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Twin",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "ember_valley_access, starlight_strand_access"
+                ],
+                "visibility_rules": ["slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 550,
+                        "y": 655
+                    }
+                ]
+            },
+            {
+                "name": "Radiant Yolky",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["rng_slimes, slimepedia_radiant"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Slimepedia",
+                        "x": 454,
+                        "y": 655
+                    }
+                ]
+            }
+        ]
+    }
+]

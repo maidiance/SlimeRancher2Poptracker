@@ -1,0 +1,1562 @@
+[
+    {
+        "name": "StarlightStrand",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            "starlight_strand_access"
+        ],
+        "children": [
+            {
+                "name": "Treasure Pod Starlight Strand - Behind Honey-Rock Plort Door tunnel",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 578,
+                        "y": 498
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Northeast cove cliff face",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 565,
+                        "y": 265
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Northwest island",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 252,
+                        "y": 243
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Above main area entrance",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 406,
+                        "y": 330
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Above Plort Door tunnel",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 597,
+                        "y": 512
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Hidden low alcove in the far North",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 418,
+                        "y": 139
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Top of pillar behind south Rock Plort Door",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 549,
+                        "y": 864
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Behind high blue ruins piece overlooking Flutter Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 619,
+                        "y": 851
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Behind Hunter Plort Door under large entrance",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 499,
+                        "y": 710
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Behind Hunter Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 504,
+                        "y": 720
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Hidden blue cliffside alcove overlooking southwest beach",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 478,
+                        "y": 802
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Behind broken blue archway on first landbridge",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 417,
+                        "y": 585
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Above first pool on southwest beach",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 387,
+                        "y": 1048
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Behind Phosphor Plort Door",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 774,
+                        "y": 468
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Top of highest red waterfall",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 785,
+                        "y": 545
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Behind Angler Plort Door in waterfall",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 813,
+                        "y": 594
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Above beach by Phosphor Plort Door",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 751,
+                        "y": 403
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - In central tunnel between blue and red sides",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 680,
+                        "y": 653
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Lower waterside cave on east beach",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 736,
+                        "y": 431
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Top of sandy arch across from Flutter Plort Door",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 902,
+                        "y": 475
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Above the central cave hole",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 660,
+                        "y": 686
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - In the small pool above the southeast red area",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 826,
+                        "y": 746
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Above southeast Angler Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 925,
+                        "y": 895
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Next to southeast Angler Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 918,
+                        "y": 862
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Furthest southeast pillar",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 1000,
+                        "y": 893
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Under Flutter Gordo in back corner",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 677,
+                        "y": 1009
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Under Flutter Gordo to the right of research drone",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 662,
+                        "y": 980
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - In howling hole by big slime rock",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 771,
+                        "y": 1020
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Hidden Flutter Plort Door right of Flutter Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 587,
+                        "y": 1024
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Red side rock before Flutter Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 734,
+                        "y": 827
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Hidden southwest sandy cave",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 149,
+                        "y": 941
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Above east-side ruins",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 871,
+                        "y": 598
+                    }
+                ]
+            },
+            {
+                "name": "Treasure Pod Starlight Strand - Top of large blue island",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["treasure_pods"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 272,
+                        "y": 477
+                    }
+                ]
+            },
+            {
+                "name": "Gordo - Hunter",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["gordos"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 542,
+                        "y": 740
+                    }
+                ]
+            },
+            {
+                "name": "Gordo - Honey",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["gordos"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 729,
+                        "y": 480
+                    }
+                ]
+            },
+            {
+                "name": "Gordo - Ringtail",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["gordos"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 854,
+                        "y": 835
+                    }
+                ]
+            },
+            {
+                "name": "Gordo - Angler",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["gordos"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 922,
+                        "y": 881
+                    }
+                ]
+            },
+            {
+                "name": "Gordo - Flutter",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["gordos"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 682,
+                        "y": 953
+                    }
+                ]
+            },
+            {
+                "name": "Map Node - Starlight Strand 1",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["map_nodes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 430,
+                        "y": 209
+                    }
+                ]
+            },
+            {
+                "name": "Map Node - Starlight Strand 2",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["map_nodes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 641,
+                        "y": 531
+                    }
+                ]
+            },
+            {
+                "name": "Map Node - Starlight Strand 3",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["map_nodes"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 760,
+                        "y": 984
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Starlight Strand - Start of Blue area",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone archive key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 503,
+                        "y": 510
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Starlight Strand - Mushroom Alley",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone archive key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 555,
+                        "y": 801
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Starlight Strand - In front of Honey Gordo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone archive key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 732,
+                        "y": 513
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Starlight Strand - Central Blue-Red split area",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone archive key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 661,
+                        "y": 617
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Starlight Strand - Southeast Red path",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone archive key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 906,
+                        "y": 715
+                    }
+                ]
+            },
+            {
+                "name": "Research Drone Starlight Strand - Grey Labyrinth Gate",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["research_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Archive",
+                        "access_rules": ["drone archive key"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 680,
+                        "y": 983
+                    }
+                ]
+            },
+            {
+                "name": "Ghostly Drone - Starlight Strand",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "progressive_jetpack"
+                ],
+                "visibility_rules": ["ghostly_drones"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 645,
+                        "y": 653,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Starlight Strand - Rock (Tunnel)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 630,
+                        "y": 506,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Starlight Strand - Honey (Tunnel)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 553,
+                        "y": 463,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Starlight Strand - Hunter (Behind Spawn)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 436,
+                        "y": 306,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Starlight Strand - Hunter (Blue area)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 510,
+                        "y": 788,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Starlight Strand - Hunter (Cave behind Gordo)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 514,
+                        "y": 703,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Starlight Strand - Rock (Seaside)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 497,
+                        "y": 848,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Starlight Strand - Angler (Red side Waterfall)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 748,
+                        "y": 575,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Starlight Strand - Pink (Blue Feral Area)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 639,
+                        "y": 629,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Starlight Strand - Phosphor (Tunnel West)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 688,
+                        "y": 444,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Starlight Strand - Flutter (North Seaside)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 832,
+                        "y": 529,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Starlight Strand - Phosphor (Tunnel East)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 755,
+                        "y": 473,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Plort Door Starlight Strand - Flutter (Blue back wall)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "visibility_rules": ["plort_doors"],
+                "sections": [
+                    {
+                        "name": "Location",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "StarlightStrand",
+                        "x": 580,
+                        "y": 989,
+                        "shape": "diamond"
+                    }
+                ]
+            }
+        ]
+    }
+]
