@@ -751,8 +751,8 @@
                 "map_locations": [
                     {
                         "map": "GreyLabyrinth",
-                        "x": 20,
-                        "y": 20
+                        "x": 1723,
+                        "y": 3632
                     }
                 ]
             },
@@ -776,8 +776,8 @@
                 "map_locations": [
                     {
                         "map": "GreyLabyrinth",
-                        "x": 20,
-                        "y": 20
+                        "x": 2945,
+                        "y": 3008
                     }
                 ]
             },
@@ -801,8 +801,8 @@
                 "map_locations": [
                     {
                         "map": "GreyLabyrinth",
-                        "x": 20,
-                        "y": 20
+                        "x": 2256,
+                        "y": 2297
                     }
                 ]
             },
@@ -826,8 +826,8 @@
                 "map_locations": [
                     {
                         "map": "GreyLabyrinth",
-                        "x": 20,
-                        "y": 20
+                        "x": 439,
+                        "y": 2595
                     }
                 ]
             },
@@ -851,8 +851,8 @@
                 "map_locations": [
                     {
                         "map": "GreyLabyrinth",
-                        "x": 20,
-                        "y": 20
+                        "x": 813,
+                        "y": 1168
                     }
                 ]
             },
@@ -876,8 +876,8 @@
                 "map_locations": [
                     {
                         "map": "GreyLabyrinth",
-                        "x": 20,
-                        "y": 20
+                        "x": 3906,
+                        "y": 2002
                     }
                 ]
             },
@@ -901,8 +901,8 @@
                 "map_locations": [
                     {
                         "map": "GreyLabyrinth",
-                        "x": 20,
-                        "y": 20
+                        "x": 3552,
+                        "y": 2502
                     }
                 ]
             },
@@ -1289,8 +1289,8 @@
                 "map_locations": [
                     {
                         "map": "GreyLabyrinth",
-                        "x": 20,
-                        "y": 20
+                        "x": 864,
+                        "y": 3338
                     }
                 ]
             },
@@ -1361,8 +1361,8 @@
                 "map_locations": [
                     {
                         "map": "GreyLabyrinth",
-                        "x": 20,
-                        "y": 20
+                        "x": 3800,
+                        "y": 1860
                     }
                 ]
             },
@@ -1409,8 +1409,8 @@
                 "map_locations": [
                     {
                         "map": "GreyLabyrinth",
-                        "x": 20,
-                        "y": 20
+                        "x": 2160,
+                        "y": 1092
                     }
                 ]
             }
