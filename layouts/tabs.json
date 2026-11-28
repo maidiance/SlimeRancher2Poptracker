@@ -1,0 +1,93 @@
+{
+    "tabbed_maps_vertical": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "Rainbow Fields",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "RainbowFields"
+                    ]
+                }
+            },
+            {
+                "title": "Starlight Strand",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "StarlightStrand"
+                    ]
+                }
+            },
+            {
+                "title": "Ember Valley",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "EmberValley"
+                    ]
+                }
+            },
+            {
+                "title": "Powderfall Bluffs",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "PowderfallBluffs"
+                    ]
+                }
+            },
+            {
+                "title": "Grey Labyrinth",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "GreyLabyrinth"
+                    ]
+                }
+            }
+        ]
+    },
+    "tabbed_maps_additional": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "Fabricator",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "Fabricator"
+                    ]
+                }
+            },
+            {
+                "title": "Plort Market",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "PlortMarket"
+                    ]
+                }
+            },
+            {
+                "title": "Slimepedia",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "Slimepedia"
+                    ]
+                }
+            },
+            {
+                "title": "Polestar",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "PolestarProvisions"
+                    ]
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,228 @@
+{
+    "key_items_grid": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0,0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "vertical",
+                "margin": "0,0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "2, 2",
+                        "h_alignment": "left",
+                        "item_h_alignment": "center",
+                        "item_v_alignment": "center",
+                        "item_height": 36,
+                        "item_width": 36,
+                        "rows": [
+                            [
+
+                                "prisma_shard",
+                                "resource_harvester",
+                                "progressive_jetpack",
+                                "drone_archive_key"
+                            ],
+                            [
+                                "radiant_projector_blueprint",
+                                "harmonizer_dreamland",
+                                "harmonizer_lava_depths",
+                                "harmonizer_terrarium",
+                                "harmonizer_waterworks",
+                                "harmonizer_core_path"
+                            ],
+                            [
+                                "the_archway_access",
+                                "the_gully_access",
+                                "the_tidepools_access",
+                                "the_den_access",
+                                "the_digsite_access",
+                                "ember_valley_access",
+                                "starlight_strand_access",
+                                "powderfall_bluffs_access"
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "upgrades_grid": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0,0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "vertical",
+                "margin": "0,0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "2, 2",
+                        "h_alignment": "left",
+                        "item_h_alignment": "center",
+                        "item_v_alignment": "center",
+                        "item_height": 36,
+                        "item_width": 36,
+                        "rows": [
+                            [
+                                "corral_plans",
+                                "corral_upgrade_walls",
+                                "corral_upgrade_plort_collector",
+                                "corral_upgrade_music_box",
+                                "corral_upgrade_solar_shield",
+                                "corral_upgrade_auto_feeder",
+                                "corral_upgrade_air_net"
+                            ],
+                            [
+                                "coop_plans",
+                                "coop_upgrade_walls",
+                                "coop_upgrade_vitamizer",
+                                "coop_upgrade_deluxe_coop",
+                                "coop_upgrade_auto_feeder"
+                            ],
+                            [
+                                "garden_plans",
+                                "garden_upgrade_sprinkler",
+                                "garden_upgrade_nutrient_soil",
+                                "garden_upgrade_deluxe_garden",
+                                "garden_upgrade_scareslime"
+                            ],
+                            [
+                                "ranch_plot_conservatory",
+                                "ranch_plot_the_archway",
+                                "ranch_plot_the_gully",
+                                "ranch_plot_the_tidepools",
+                                "ranch_plot_the_den",
+                                "ranch_plot_the_digsite"
+                            ],
+                            [
+                                "pond_plans",
+                                "pond_upgrade_plort_collector",
+                                "incinerator_plans",
+                                "incinerator_upgrade_plort_collector",
+                                "incinerator_upgrade_ash_trough",
+                                "silo_plans",
+                                "progressive_silo_storage_capacity"
+                            ],
+                            [
+                                "teleporter_starlight_strand",
+                                "teleporter_ember_valley",
+                                "teleporter_powderfall_bluffs",
+                                "teleporter_grey_labyrinth",
+                                "home_teleporter_blue",
+                                "home_teleporter_red",
+                                "home_teleporter_green",
+                                "home_teleporter_yellow"
+                            ],
+                            [
+                                "portable_fabricator",
+                                "progressive_health_tank",
+                                "progressive_energy_tank",
+                                "progressive_dash_boots",
+                                "progressive_tank_booster",
+                                "progressive_extra_tank",
+                                "water_tank"
+
+                            ],
+                            [
+                                "pulse_wave",
+                                "progressive_tank_guard",
+                                "progressive_golden_sureshot",
+                                "progressive_shadow_sureshot",
+                                "progressive_regenerator",
+                                "progressive_power_injector"
+                            ],
+                            [
+                                "jetpack_drive",
+                                "heart_cell",
+                                "power_chip",
+                                "dash_boot_module",
+                                "storage_cell",
+                                "vac_tank",
+                                "tank_liner"
+                            ],
+                            [
+                                "sureshot_module",
+                                "shadow_sureshot_module",
+                                "regen_module",
+                                "injector_module"
+                            ],
+                            [
+                                "quantum_drone_station",
+                                "market_link",
+                                "refinery_link",
+                                "med_station",
+                                "dash_pad",
+                                "spring_pad"
+                            ],
+                            [
+                                "portable_scare_slime",
+                                "portable_water_tap",
+                                "super_hydro_turret",
+                                "gordo_snare_advanced",
+                                "dream_lantern_t2",
+                                "nullifier",
+                                "disruption_detector"
+                            ],
+                            [
+                                "progressive_shop_catalog"
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "settings_grid": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0,0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "vertical",
+                "margin": "0,0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "2, 2",
+                        "h_alignment": "left",
+                        "item_h_alignment": "center",
+                        "item_v_alignment": "center",
+                        "item_height": 36,
+                        "item_width": 36,
+                        "rows": [
+                            [
+                                "fabricator",
+                                "plort_market",
+                                "sanctuary",
+                                "ranch_plots",
+                                "plot_upgrades"
+                            ],
+                            [
+                                "slimepedia_slimes",
+                                "slimepedia_radiant",
+                                "slimepedia_resources",
+                                "weather",
+                                "rng_slimes"
+                            ],
+                            [
+                                "treasure_pods",
+                                "map_nodes",
+                                "plort_doors",
+                                "gordos",
+                                "research_drones",
+                                "ghostly_drones",
+                                "shadow_doors"
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
