@@ -1,0 +1,1381 @@
+[
+    {
+        "name": "Radiant projector blueprint",
+        "type": "toggle",
+        "img": "images/items/radiant_projector.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "radiant_projector_blueprint"
+    },
+    {
+        "name": "Corral upgrade plort collector",
+        "type": "toggle",
+        "img": "images/items/plort_collector.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "corral_upgrade_plort_collector"
+    },
+    {
+        "name": "Storage cell",
+        "type": "consumable",
+        "img": "images/items/storage_cell.png",
+        "min_quantity": 0,
+        "max_quantity": 8,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "storage_cell"
+    },
+    {
+        "name": "Gordo snare advanced",
+        "type": "toggle",
+        "img": "images/items/gordo_snare.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "gordo_snare_advanced"
+    },
+    {
+        "name": "Corral upgrade music box",
+        "type": "toggle",
+        "img": "images/items/corral_music_box.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "corral_upgrade_music_box"
+    },
+    {
+        "name": "Progressive extra tank",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "progressive extra tank stage1",
+                "inherit_codes": true,
+                "img": "/images/items/extra_tank.png",
+                "codes": "progressive_extra_tank, progressive_extra_tank_stage1"
+            },
+            {
+                "name": "progressive extra tank stage2",
+                "inherit_codes": true,
+                "img": "/images/items/extra_tank.png",
+                "codes": "progressive_extra_tank_stage2"
+            },
+            {
+                "name": "progressive extra tank stage3",
+                "inherit_codes": true,
+                "img": "/images/items/extra_tank.png",
+                "codes": "progressive_extra_tank_stage3"
+            }
+        ]
+    },
+    {
+        "name": "Portable water tap",
+        "type": "toggle",
+        "img": "images/items/portable_water_tap.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "portable_water_tap"
+    },
+    {
+        "name": "Resource harvester",
+        "type": "toggle",
+        "img": "images/items/resource_harvester.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "resource_harvester"
+    },
+    {
+        "name": "Harmonizer dreamland",
+        "type": "toggle",
+        "img": "images/items/harmonizer_dreamland.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "harmonizer_dreamland"
+    },
+    {
+        "name": "Ranch plot conservatory",
+        "type": "toggle",
+        "img": "images/items/ranch_conservatory.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ranch_plot_conservatory"
+    },
+    {
+        "name": "Incinerator_plans",
+        "type": "toggle",
+        "img": "images/items/incinerator.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "incinerator_plans"
+    },
+    {
+        "name": "Silo_upgrade_storage_3",
+        "type": "toggle",
+        "img": "images/items/silo_upgrade_storage_3.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "silo_upgrade_storage_3"
+    },
+    {
+        "name": "Warp_depot_snowy",
+        "type": "toggle",
+        "img": "images/items/warp_depot_snowy.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "warp_depot_snowy"
+    },
+    {
+        "name": "Regen module",
+        "type": "consumable",
+        "img": "images/items/regen_module.png",
+        "min_quantity": 0,
+        "max_quantity": 2,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "regen_module"
+    },
+    {
+        "name": "Coop upgrade walls",
+        "type": "toggle",
+        "img": "images/items/upgrade_walls.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "coop_upgrade_walls"
+    },
+    {
+        "name": "Garden upgrade sprinkler",
+        "type": "toggle",
+        "img": "images/items/garden_sprinkler.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "garden_upgrade_sprinkler"
+    },
+    {
+        "name": "Disruption detector",
+        "type": "consumable",
+        "img": "images/items/disruption_detector.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "disruption_detector"
+    },
+    {
+        "name": "Shadow sureshot module",
+        "type": "consumable",
+        "img": "images/items/shadow_sureshot_module.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "shadow_sureshot_module"
+    },
+    {
+        "name": "Coop upgrade vitamizer",
+        "type": "toggle",
+        "img": "images/items/coop_vitamizer.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "coop_upgrade_vitamizer"
+    },
+    {
+        "name": "Harmonizer terrarium",
+        "type": "toggle",
+        "img": "images/items/harmonizer_terrarium.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "harmonizer_terrarium"
+    },
+    {
+        "name": "The archway access",
+        "type": "toggle",
+        "img": "images/items/the_archway.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "the_archway_access"
+    },
+    {
+        "name": "Coop upgrade deluxe coop",
+        "type": "toggle",
+        "img": "images/items/coop_deluxe_coop.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "coop_upgrade_deluxe_coop"
+    },
+    {
+        "name": "Super hydro turret",
+        "type": "toggle",
+        "img": "images/items/super_hydro_turret.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "super_hydro_turret"
+    },
+    {
+        "name": "Teleporter ember valley",
+        "type": "toggle",
+        "img": "images/items/teleporter_ember_valley.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "teleporter_ember_valley"
+    },
+    {
+        "name": "Warp_depot_grey_ember_valley",
+        "type": "toggle",
+        "img": "images/items/warp_depot_grey_ember_valley.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "warp_depot_grey_ember_valley"
+    },
+    {
+        "name": "Pond upgrade plort collector",
+        "type": "toggle",
+        "img": "images/items/plort_collector.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "pond_upgrade_plort_collector"
+    },
+    {
+        "name": "Home teleporter yellow",
+        "type": "toggle",
+        "img": "images/items/teleporter_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "home_teleporter_yellow"
+    },
+    {
+        "name": "Spring pad",
+        "type": "toggle",
+        "img": "images/items/spring_pad.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "spring_pad"
+    },
+    {
+        "name": "Warp_depot_berry",
+        "type": "toggle",
+        "img": "images/items/warp_depot_berry.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "warp_depot_berry"
+    },
+    {
+        "name": "Ember valley access",
+        "type": "toggle",
+        "img": "images/items/ember_valley.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ember_valley_access"
+    },
+    {
+        "name": "Injector module",
+        "type": "consumable",
+        "img": "images/items/injector_module.png",
+        "min_quantity": 0,
+        "max_quantity": 2,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "injector_module"
+    },
+    {
+        "name": "Progressive jetpack",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "progressive jetpack stage1",
+                "inherit_codes": true,
+                "img": "/images/items/jetpack.png",
+                "codes": "progressive_jetpack, progressive_jetpack_stage1"
+            },
+            {
+                "name": "progressive jetpack stage2",
+                "inherit_codes": true,
+                "img": "/images/items/jetpack.png",
+                "codes": "progressive_jetpack_stage2"
+            },
+            {
+                "name": "progressive jetpack stage3",
+                "inherit_codes": true,
+                "img": "/images/items/jetpack.png",
+                "codes": "progressive_jetpack_stage3"
+            }
+        ]
+    },
+    {
+        "name": "Corral upgrade solar shield",
+        "type": "toggle",
+        "img": "images/items/corral_solar_shield.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "corral_upgrade_solar_shield"
+    },
+    {
+        "name": "Refinery link",
+        "type": "toggle",
+        "img": "images/items/refinery_link.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "refinery_link"
+    },
+    {
+        "name": "Pond plans",
+        "type": "toggle",
+        "img": "images/items/pond.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "pond_plans"
+    },
+    {
+        "name": "Harmonizer lava depths",
+        "type": "toggle",
+        "img": "images/items/harmonizer_lava_depths.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "harmonizer_lava_depths"
+    },
+    {
+        "name": "Corral plans",
+        "type": "toggle",
+        "img": "images/items/corral.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "corral_plans"
+    },
+    {
+        "name": "Coop plans",
+        "type": "toggle",
+        "img": "images/items/coop.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "coop_plans"
+    },
+    {
+        "name": "Warp_depot_violet",
+        "type": "toggle",
+        "img": "images/items/warp_depot_violet.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "warp_depot_violet"
+    },
+    {
+        "name": "Tank liner",
+        "type": "consumable",
+        "img": "images/items/vac_tank.png",
+        "min_quantity": 0,
+        "max_quantity": 3,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "tank_liner"
+    },
+    {
+        "name": "Silo plans",
+        "type": "toggle",
+        "img": "images/items/silo.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "silo_plans"
+    },
+    {
+        "name": "Progressive tank booster",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "progressive tank booster stage1",
+                "inherit_codes": true,
+                "img": "/images/items/tank_booster.png",
+                "codes": "progressive_tank_booster, progressive_tank_booster_stage1"
+            },
+            {
+                "name": "progressive tank booster stage2",
+                "inherit_codes": true,
+                "img": "/images/items/tank_booster.png",
+                "codes": "progressive_tank_booster_stage2"
+            },
+            {
+                "name": "progressive tank booster stage3",
+                "inherit_codes": true,
+                "img": "/images/items/tank_booster.png",
+                "codes": "progressive_tank_booster_stage3"
+            }
+        ]
+    },
+    {
+        "name": "Starlight strand access",
+        "type": "toggle",
+        "img": "images/items/starlight_strand.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "starlight_strand_access"
+    },
+    {
+        "name": "Powderfall bluffs access",
+        "type": "toggle",
+        "img": "images/items/powderfall_bluffs.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "powderfall_bluffs_access"
+    },
+    {
+        "name": "Dream lantern t2",
+        "type": "toggle",
+        "img": "images/items/dream_lantern.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "dream_lantern_t2"
+    },
+    {
+        "name": "Market link",
+        "type": "toggle",
+        "img": "images/items/market_link.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "market_link"
+    },
+    {
+        "name": "Powderfall_bluffs_craft_cache",
+        "type": "toggle",
+        "img": "images/items/powderfall_bluffs_craft_cache.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "powderfall_bluffs_craft_cache"
+    },
+    {
+        "name": "Corral upgrade walls",
+        "type": "toggle",
+        "img": "images/items/upgrade_walls.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "corral_upgrade_walls"
+    },
+    {
+        "name": "Heart cell",
+        "type": "consumable",
+        "img": "images/items/heart_cell.png",
+        "min_quantity": 0,
+        "max_quantity": 4,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "heart_cell"
+    },
+    {
+        "name": "Sureshot module",
+        "type": "consumable",
+        "img": "images/items/sureshot_module.png",
+        "min_quantity": 0,
+        "max_quantity": 3,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "sureshot_module"
+    },
+    {
+        "name": "Coop upgrade auto feeder",
+        "type": "toggle",
+        "img": "images/items/coop_autofeeder.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "coop_upgrade_auto_feeder"
+    },
+    {
+        "name": "Portable scareslime",
+        "type": "toggle",
+        "img": "images/items/portable_scareslime.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "portable_scare_slime"
+    },
+    {
+        "name": "The tidepools access",
+        "type": "toggle",
+        "img": "images/items/the_tidepools.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "the_tidepools_access"
+    },
+    {
+        "name": "Incinerator upgrade plort collector",
+        "type": "toggle",
+        "img": "images/items/plort_collector.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "incinerator_upgrade_plort_collector"
+    },
+    {
+        "name": "Dash pad",
+        "type": "toggle",
+        "img": "images/items/dash_pad.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "dash_pad"
+    },
+    {
+        "name": "The gully access",
+        "type": "toggle",
+        "img": "images/items/the_gully.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "the_gully_access"
+    },
+    {
+        "name": "Prisma shard",
+        "type": "consumable",
+        "img": "images/items/prisma_shard.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "prisma_shard"
+    },
+    {
+        "name": "Progressive dash boots",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "progressive dash boots stage1",
+                "inherit_codes": true,
+                "img": "/images/items/dash_boots.png",
+                "codes": "progressive_dash_boots, progressive_dash_boots_stage1"
+            },
+            {
+                "name": "progressive dash boots stage2",
+                "inherit_codes": true,
+                "img": "/images/items/dash_boots.png",
+                "codes": "progressive_dash_boots_stage2"
+            },
+            {
+                "name": "progressive_dash_boots stage3",
+                "inherit_codes": true,
+                "img": "/images/items/dash_boots.png",
+                "codes": "progressive_dash_boots_stage3"
+            }
+        ]
+    },
+    {
+        "name": "Teleporter starlight strand",
+        "type": "toggle",
+        "img": "images/items/teleporter_starlight_strand.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "teleporter_starlight_strand"
+    },
+    {
+        "name": "Dash boot module",
+        "type": "toggle",
+        "img": "images/items/dash_boot_module.png",
+        "overlay_align": "right",
+        "codes": "dash_boot_module"
+    },
+    {
+        "name": "Red_vac_style",
+        "type": "toggle",
+        "img": "images/items/red_vac_style.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "red_vac_style"
+    },
+    {
+        "name": "Harmonizer waterworks",
+        "type": "toggle",
+        "img": "images/items/harmonizer_waterworks.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "harmonizer_waterworks"
+    },
+    {
+        "name": "Home teleporter blue",
+        "type": "toggle",
+        "img": "images/items/teleporter_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "home_teleporter_blue"
+    },
+    {
+        "name": "Progressive shadow sureshot",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "progressive shadow sureshot stage1",
+                "inherit_codes": true,
+                "img": "/images/items/shadow_sureshot.png",
+                "codes": "progressive_shadow_sureshot, progressive_shadow_sureshot_stage1"
+            },
+            {
+                "name": "progressive shadow sureshot stage2",
+                "inherit_codes": true,
+                "img": "/images/items/shadow_sureshot.png",
+                "codes": "progressive_shadow_sureshot_stage2"
+            },
+            {
+                "name": "progressive shadow sureshot stage3",
+                "inherit_codes": true,
+                "img": "/images/items/shadow_sureshot.png",
+                "codes": "progressive_shadow_sureshot_stage3"
+            }
+        ]
+    },
+    {
+        "name": "Teleporter powderfall bluffs",
+        "type": "toggle",
+        "img": "images/items/teleporter_powderfall_bluffs.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "teleporter_powderfall_bluffs"
+    },
+    {
+        "name": "Ranch plot the digsite",
+        "type": "toggle",
+        "img": "images/items/the_digsite.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ranch_plot_the_digsite"
+    },
+    {
+        "name": "Progressive shop catalog",
+        "type": "consumable",
+        "img": "images/items/shop_catalog.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressive_shop_catalog"
+    },
+    {
+        "name": "Progressive tank guard",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "progressive tank guard stage1",
+                "inherit_codes": true,
+                "img": "/images/items/tank_guard.png",
+                "codes": "progressive_tank_guard, progressive_tank_guard_stage1"
+            },
+            {
+                "name": "progressive tank guard stage2",
+                "inherit_codes": true,
+                "img": "/images/items/tank_guard.png",
+                "codes": "progressive_tank_guard_stage2"
+            },
+            {
+                "name": "progressive tank guard stage3",
+                "inherit_codes": true,
+                "img": "/images/items/tank_guard.png",
+                "codes": "progressive_tank_guard_stage3"
+            }
+        ]
+    },
+    {
+        "name": "Progressive health tank",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "progressive health tank stage1",
+                "inherit_codes": true,
+                "img": "/images/items/health_tank.png",
+                "codes": "progressive_health_tank, progressive_health_tank_stage1"
+            },
+            {
+                "name": "progressive health tank stage2",
+                "inherit_codes": true,
+                "img": "/images/items/health_tank.png",
+                "codes": "progressive_health_tank_stage2"
+            },
+            {
+                "name": "progressive health tank stage3",
+                "inherit_codes": true,
+                "img": "/images/items/health_tank.png",
+                "codes": "progressive_health_tank_stage3"
+            }
+        ]
+    },
+    {
+        "name": "Corral upgrade air net",
+        "type": "toggle",
+        "img": "images/items/corral_air_net.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "corral_upgrade_air_net"
+    },
+    {
+        "name": "Pulse_wave",
+        "type": "toggle",
+        "img": "images/items/pulse_wave.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "pulse_wave"
+    },
+    {
+        "name": "Portable fabricator",
+        "type": "toggle",
+        "img": "images/items/fabricator.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "portable_fabricator"
+    },
+    {
+        "name": "The den access",
+        "type": "toggle",
+        "img": "images/items/the_den.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "the_den_access"
+    },
+    {
+        "name": "Incinerator upgrade ash trough",
+        "type": "toggle",
+        "img": "images/items/incinerator_ash_trough.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "incinerator_upgrade_ash_trough"
+    },
+    {
+        "name": "Garden upgrade nutrient soil",
+        "type": "toggle",
+        "img": "images/items/garden_nutrient_soil.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "garden_upgrade_nutrient_soil"
+    },
+    {
+        "name": "Home teleporter red",
+        "type": "toggle",
+        "img": "images/items/teleporter_red.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "home_teleporter_red"
+    },
+    {
+        "name": "Archive_key_component",
+        "type": "consumable",
+        "img": "images/items/archive_key_component.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "archive_key_component"
+    },
+    {
+        "name": "Corral upgrade auto feeder",
+        "type": "toggle",
+        "img": "images/items/corral_auto_feeder.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "corral_upgrade_auto_feeder"
+    },
+    {
+        "name": "Med station",
+        "type": "toggle",
+        "img": "images/items/med_station.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "med_station"
+    },
+    {
+        "name": "Harmonizer core path",
+        "type": "toggle",
+        "img": "images/items/harmonizer_core_path.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "harmonizer_core_path"
+    },
+    {
+        "name": "Garden upgrade deluxe garden",
+        "type": "toggle",
+        "img": "images/items/garden_deluxe_garden.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "garden_upgrade_deluxe_garden"
+    },
+    {
+        "name": "Garden upgrade scareslime",
+        "type": "toggle",
+        "img": "images/items/garden_scareslime.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "garden_upgrade_scareslime"
+    },
+    {
+        "name": "Water tank",
+        "type": "toggle",
+        "img": "images/items/water_tank.png",
+        "initial_active_state": false,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "codes": "water_tank"
+    },
+    {
+        "name": "Progressive energy tank",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "progressive energy tank stage1",
+                "inherit_codes": true,
+                "img": "/images/items/energy_tank.png",
+                "codes": "progressive_energy_tank, progressive_energy_tank_stage1"
+            },
+            {
+                "name": "progressive energy tank stage2",
+                "inherit_codes": true,
+                "img": "/images/items/energy_tank.png",
+                "codes": "progressive_energy_tank_stage2"
+            },
+            {
+                "name": "progressive energy tank stage3",
+                "inherit_codes": true,
+                "img": "/images/items/energy_tank.png",
+                "codes": "progressive_energy_tank_stage3"
+            }
+        ]
+    },
+    {
+        "name": "Quantum drone station",
+        "type": "toggle",
+        "img": "images/items/quantum_drone.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "quantum_drone_station"
+    },
+    {
+        "name": "Silo_upgrade_storage_2",
+        "type": "toggle",
+        "img": "images/items/silo_upgrade_storage_2.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "silo_upgrade_storage_2"
+    },
+    {
+        "name": "Garden plans",
+        "type": "toggle",
+        "img": "images/items/garden.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "garden_plans"
+    },
+    {
+        "name": "Power chip",
+        "type": "consumable",
+        "img": "images/items/power_chip.png",
+        "min_quantity": 0,
+        "max_quantity": 5,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "power_chip"
+    },
+    {
+        "name": "Ranch plot the tidepools",
+        "type": "toggle",
+        "img": "images/items/the_tidepools.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ranch_plot_the_tidepools"
+    },
+    {
+        "name": "Jetpack drive",
+        "type": "toggle",
+        "img": "images/items/jetpack_drive.png",
+        "overlay_align": "right",
+        "codes": "jetpack_drive"
+    },
+    {
+        "name": "Silo upgrade storage capacity",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "progressive silo storage stage1",
+                "inherit_codes": true,
+                "img": "images/items/silo_storage.png",
+                "codes": "progressive_silo_storage_capacity, progressive_silo_storage_stage1"
+            },
+            {
+                "name": "progressive silo storage stage2",
+                "inherit_codes": true,
+                "img": "images/items/silo_storage.png",
+                "codes": "progressive_silo_storage_stage2"
+            },
+            {
+                "name": "progressive silo storage stage3",
+                "inherit_codes": true,
+                "img": "images/items/silo_storage.png",
+                "codes": "progressive_silo_storage_stage3"
+            }
+        ]
+    },
+    {
+        "name": "Progressive regenerator",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "progressive regenerator stage1",
+                "inherit_codes": true,
+                "img": "/images/items/regenerator.png",
+                "codes": "progressive_regenerator, progressive_regenerator_stage1"
+            },
+            {
+                "name": "progressive regenerator stage2",
+                "inherit_codes": true,
+                "img": "/images/items/regenerator.png",
+                "codes": "progressive_regenerator_stage2"
+            },
+            {
+                "name": "progressive regenerator stage3",
+                "inherit_codes": true,
+                "img": "/images/items/regenerator.png",
+                "codes": "progressive_regenerator_stage3"
+            }
+        ]
+    },
+    {
+        "name": "Nullifier",
+        "type": "toggle",
+        "img": "images/items/nullifier.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "nullifier"
+    },
+    {
+        "name": "Ranch plot the den",
+        "type": "toggle",
+        "img": "images/items/the_den.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ranch_plot_the_den"
+    },
+    {
+        "name": "Progressive power injector",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "progressive power injector stage1",
+                "inherit_codes": true,
+                "img": "/images/items/power_injector.png",
+                "codes": "progressive_power_injector, progressive_power_injector_stage1"
+            },
+            {
+                "name": "progressive power injector stage2",
+                "inherit_codes": true,
+                "img": "/images/items/power_injector.png",
+                "codes": "progressive_power_injector_stage2"
+            },
+            {
+                "name": "progressive power injector stage3",
+                "inherit_codes": true,
+                "img": "/images/items/power_injector.png",
+                "codes": "progressive_power_injector_stage3"
+            }
+        ]
+    },
+    {
+        "name": "Teleporter grey labyrinth",
+        "type": "toggle",
+        "img": "images/items/teleporter_grey_labyrinth.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "teleporter_grey_labyrinth"
+    },
+    {
+        "name": "Drone archive key",
+        "type": "toggle",
+        "img": "images/items/archive_key.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "drone_archive_key"
+    },
+    {
+        "name": "Vac tank",
+        "type": "consumable",
+        "img": "images/items/vac_tank.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "vac_tank"
+    },
+    {
+        "name": "Home teleporter green",
+        "type": "toggle",
+        "img": "images/items/teleporter_green.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "home_teleporter_green"
+    },
+    {
+        "name": "Ranch plot the gully",
+        "type": "toggle",
+        "img": "images/items/the_gully.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ranch_plot_the_gully"
+    },
+    {
+        "name": "Progressive golden sureshot",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "progressive golden sureshot stage1",
+                "inherit_codes": true,
+                "img": "/images/items/golden_sureshot.png",
+                "codes": "progressive_golden_sureshot, progressive_golden_sureshot_stage1"
+            },
+            {
+                "name": "progressive golden sureshot stage2",
+                "inherit_codes": true,
+                "img": "/images/items/golden_sureshot.png",
+                "codes": "progressive_golden_sureshot_stage2"
+            },
+            {
+                "name": "progressive golden sureshot stage3",
+                "inherit_codes": true,
+                "img": "/images/items/golden_sureshot.png",
+                "codes": "progressive_golden_sureshot_stage3"
+            }
+        ]
+    },
+    {
+        "name": "Ranch plot the archway",
+        "type": "toggle",
+        "img": "images/items/the_archway.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ranch_plot_the_archway"
+    },
+    {
+        "name": "The digsite access",
+        "type": "toggle",
+        "img": "images/items/the_digsite.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "the_digsite_access"
+    },
+    {
+        "name": "Plort market rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/plort_market.png",
+                "codes": "plort_market",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Shadow doors rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/shadow_doors.png",
+                "codes": "shadow_doors",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Sanctuary rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/sanctuary.png",
+                "codes": "sanctuary",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Plort doors rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/plort_doors.png",
+                "codes": "plort_doors",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Ranch plots rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/ranch_plots.png",
+                "codes": "ranch_plots",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Ranch plot upgrades rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/plot_upgrades.png",
+                "codes": "plot_upgrades",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Fabricator rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/fabricator.png",
+                "codes": "fabricator",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Research drones rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/research_drones.png",
+                "codes": "research_drones",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Ghostly drones rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/ghostly_drones.png",
+                "codes": "ghostly_drones",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Treasure pods rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/treasure_pods.png",
+                "codes": "treasure_pods",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Map nodes rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/map_nodes.png",
+                "codes": "map_nodes",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Slimepedia slimes rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/slimepedia_slimes.png",
+                "codes": "slimepedia_slimes",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Slimepedia resources rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/slimepedia_resources.png",
+                "codes": "slimepedia_resources",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Slimepedia radiant rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/slimepedia_radiant.png",
+                "codes": "slimepedia_radiant",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Weather rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/weather.png",
+                "codes": "weather",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Gordo rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/gordos.png",
+                "codes": "gordos",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Rng slimes rando",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": "true",
+        "stages": [
+            {
+                "img": "images/items/rng_slimes.png",
+                "codes": "rng_slimes",
+                "inherit_codes": false
+            }
+        ]
+    }
+]

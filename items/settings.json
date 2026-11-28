@@ -1,0 +1,21 @@
+[
+  { "name": "Setting: Plort Market", "type": "toggle", "codes": "PlortMarket" },
+  { "name": "Setting: Shadow Doors", "type": "toggle", "codes": "ShadowDoors" },
+  { "name": "Setting: Sanctuary", "type": "toggle", "codes": "Sanctuary" },
+  { "name": "Setting: Plort Doors", "type": "toggle", "codes": "PlortDoors" },
+  { "name": "Setting: Ghostly Drones", "type": "toggle", "codes": "GhostlyDrones" },
+  { "name": "Setting: Fabricator", "type": "toggle", "codes": "Fabricator" },
+  { "name": "Setting: Research Drones", "type": "toggle", "codes": "ResearchDrones" },
+  { "name": "Setting: Conservatory Expansions", "type": "toggle", "codes": "ConservatoryExpansions" },
+  { "name": "Setting: Treasure Pods", "type": "toggle", "codes": "TreasurePods" },
+  { "name": "Setting: Plot Upgrades", "type": "toggle", "codes": "PlotUpgrades" },
+  { "name": "Setting: Map Nodes", "type": "toggle", "codes": "MapNodes" },
+  { "name": "Setting: Slimepedia Resources", "type": "toggle", "codes": "SlimepediaResources" },
+  { "name": "Setting: Slimepedia Radiant", "type": "toggle", "codes": "SlimepediaRadiant" },
+  { "name": "Setting: Include Weather Checks", "type": "toggle", "codes": "WeatherChecks" },
+  { "name": "Setting: Shop", "type": "toggle", "codes": "Shop" },
+  { "name": "Setting: Conversations", "type": "toggle", "codes": "Conversations" },
+  { "name": "Setting: Gordos", "type": "toggle", "codes": "Gordos" },
+  { "name": "Setting: Slimepedia", "type": "toggle", "codes": "Slimepedia" },
+  { "name": "Setting: Include RNG Slimes", "type": "toggle", "codes": "RngSlimes" }
+]
