@@ -1,0 +1,44 @@
+{
+    "versions": [
+        {
+            "package_version": "0.9.4",
+            "download_url": "https://github.com/maidiance/SlimeRancher2Poptracker/archive/refs/tags/sr2poptracker0.9.4.zip",
+            "sha256": "723cdc00066306ec1fdf14735222d097d7c18a734b17fe0ac6857cff6e248fa2",
+            "changelog": [
+                "Maps updated",
+                "Powderfall drone archive locations removed",
+                "Powderfall map nodes fixed"
+            ]
+        },
+        {
+            "package_version": "0.9.3",
+            "download_url": "https://github.com/maidiance/SlimeRancher2Poptracker/archive/refs/tags/sr2poptracker0.9.3.zip",
+            "sha256": "36f060904418b0e31f270a66efd45b4f58053bf5f98a099c34d40e900e349554",
+            "changelog": [
+                "Should hopefully fix the nasty bug with lacking images"
+            ]
+        },
+        {
+            "package_version": "0.9.2",
+            "download_url": "https://github.com/maidiance/SlimeRancher2Poptracker/archive/refs/tags/sr2poptracker0.9.2.zip",
+            "sha256": "0cf54501b6c4bb67fb0ee480d0d9e66cb3985bfba44d8ec8616ce9f5a63afb0d",
+            "changelog": [
+                "Grey Labyrinth map nodes added",
+                "Remaining harmonizer locations added",
+                "Everyone say thanks to Rhelys :)"
+            ]
+        },
+        {
+            "package_version": "0.9.1",
+            "download_url": "https://github.com/maidiance/SlimeRancher2Poptracker/archive/refs/tags/sr2poptracker.zip",
+            "sha256": "0fb8fd8ae58ae8279beccdd5333d3278e55eb5dab1ff4540f5b414946e8ab511",
+            "changelog": [
+                "Some visibility/settings are missing. There may be bugs. But this basic poptracker should do the trick for most of the game.",
+                "Missing logic ESPECIALLY for treasure pods outside of Rainbow fields. If you find one, please ping once and only once with the following:",
+                "Name of location:",
+                "Location: (best if you can point, or circle on the relevant map)",
+                "Locked behind: (ie: progressive jetpack)."
+            ]
+        }
+    ]
+}
