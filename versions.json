@@ -30,7 +30,7 @@
         },
         {
             "package_version": "0.9.1",
-            "download_url": "https://github.com/maidiance/SlimeRancher2Poptracker/archive/refs/tags/sr2poptracker.zip",
+            "download_url": "https://github.com/maidiance/SlimeRancher2Poptracker/archive/refs/tags/sr2poptracker0.9.1.zip",
             "sha256": "0fb8fd8ae58ae8279beccdd5333d3278e55eb5dab1ff4540f5b414946e8ab511",
             "changelog": [
                 "Some visibility/settings are missing. There may be bugs. But this basic poptracker should do the trick for most of the game.",
