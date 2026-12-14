@@ -1,6 +1,15 @@
 {
     "versions": [
         {
+            "package_version": "0.9.6",
+            "download_url": "https://github.com/maidiance/SlimeRancher2Poptracker/archive/refs/tags/sr2poptracker0.9.6.zip",
+            "sha256": "d1bff256a8ab3fd08a685948e1d4d38e3d96dfee2497663761e088b18c39f804",
+            "changelog": [
+                "Fire plort logic updated",
+                "Manifest update should get pulled in"
+            ]
+        },
+        {
             "package_version": "0.9.5",
             "download_url": "https://github.com/maidiance/SlimeRancher2Poptracker/archive/refs/tags/sr2poptracker0.9.5.zip",
             "sha256": "b779570349376ea993aa1cea863869b28ea5490dee2d16c16af38a9321c3e587",
