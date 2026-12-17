@@ -1,6 +1,13 @@
 {
     "versions": [
         {
+            "package_version": "0.9.7",
+            "download_url": "https://github.com/maidiance/SlimeRancher2Poptracker/archive/refs/tags/sr2poptracker0.9.7.zip",
+            "sha256": "95df34e986a471dd04b85d0fcba17cb4c55379e53df2ab49bb087e0b119081bd",
+            "changelog": [
+            ]
+        },
+        {
             "package_version": "0.9.6",
             "download_url": "https://github.com/maidiance/SlimeRancher2Poptracker/archive/refs/tags/sr2poptracker0.9.6.zip",
             "sha256": "d1bff256a8ab3fd08a685948e1d4d38e3d96dfee2497663761e088b18c39f804",
