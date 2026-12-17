@@ -1,6 +1,14 @@
 {
     "versions": [
         {
+            "package_version": "0.9.8",
+            "download_url": "https://github.com/maidiance/SlimeRancher2Poptracker/archive/refs/tags/sr2poptracker0.9.8.zip",
+            "sha256": "28f66e0853e043c72812fdbd3b8a5257b0b98694b6e88d8754d975c27fac25aa",
+            "changelog": [
+                "Added jetpack logic to several locations"
+            ]
+        },
+        {
             "package_version": "0.9.7",
             "download_url": "https://github.com/maidiance/SlimeRancher2Poptracker/archive/refs/tags/sr2poptracker0.9.7.zip",
             "sha256": "95df34e986a471dd04b85d0fcba17cb4c55379e53df2ab49bb087e0b119081bd",
